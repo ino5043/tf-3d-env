@@ -468,5 +468,7 @@ LOD 切替時のポッピングを防ぐ:
 - `agents/unity-architect.md` - プロジェクト構成設計
 - `agents/shader-reviewer.md` - シェーダーレビュー
 - `agents/asset-pipeline-advisor.md` - アセット管理
+- `~/.claude/skills/unity-performance-budget/examples.md` - ProfilerMarker、自動バジェットチェック、フレーム分散、品質設定のコード例
+- `~/.claude/skills/unity-memory-management/examples.md` - GC Alloc 削減、オブジェクトプーリング、Addressables の Release、メモリ監視のコード例
 - Unity Profiler ドキュメント
 - Unity Frame Debugger ドキュメント

@@ -39,8 +39,24 @@ npm run install:env -- --project /path/to/unity-project
 |---------|---|------|
 | Agents | 5 | unity-architect, shader-reviewer, performance-profiler, asset-pipeline-advisor, 3d-tdd-guide |
 | Rules | 9 | unity-architecture, performance-budget, shader-standards, asset-naming, memory-management, scene-management, unity-coding-style, git-lfs-rules, multiplayer-patterns |
-| Skills | 6 | scene-setup, optimization-checklist, build-pipeline, shader-template, ecs-migration, addressables-setup |
+| Skills | 15 | scene-setup, optimization-checklist, build-pipeline, shader-template, ecs-migration, addressables-setup, unity-architecture-patterns, unity-performance-budget, unity-shader-standards, unity-asset-naming, unity-memory-management, unity-scene-management, unity-csharp-style, unity-git-lfs, unity-multiplayer-patterns |
 | Commands | 4 | /unity-review, /perf-check, /asset-audit, /unity-tdd |
+
+ルールはプロジェクトの全セッションで常時読み込まれるため、原則・基準・チェックリストに絞っています（TFSE-014）。コード例は、対応するスキルの `examples.md` にあります。ルールの冒頭に、その場所が書かれています。
+
+| ルール | コード例のあるスキル |
+|--------|---------------------|
+| unity-architecture | unity-architecture-patterns |
+| performance-budget | unity-performance-budget |
+| shader-standards | unity-shader-standards |
+| asset-naming | unity-asset-naming |
+| memory-management | unity-memory-management |
+| scene-management | unity-scene-management |
+| unity-coding-style | unity-csharp-style |
+| git-lfs-rules | unity-git-lfs |
+| multiplayer-patterns | unity-multiplayer-patterns |
+
+ルールが指すコード例は `~/.claude/skills/` にあるため、`--project` だけでなく、`npm run install:env`（グローバル）も実行してください。
 
 ## Key Principles
 
