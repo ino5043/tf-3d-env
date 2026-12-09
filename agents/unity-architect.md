@@ -521,3 +521,7 @@ public class GameManager : MonoBehaviour
 - `agents/3d-tdd-guide.md` - Unity TDD ガイド
 - `~/.claude/rules/domain-driven.md` - DDD ルール
 - `~/.claude/rules/tradeoffs.md` - トレードオフ記録
+- `~/.claude/skills/unity-architecture-patterns/examples.md` - レイヤー構造、ECS、ScriptableObject、VContainer、Assembly Definition のコード例
+- `~/.claude/skills/unity-csharp-style/examples.md` - 命名規則、ライフサイクル順、UniTask、Update 内の最適化のコード例
+- `~/.claude/skills/unity-scene-management/examples.md` - Additive Loading、シーン間データ共有のコード例
+- `~/.claude/skills/unity-multiplayer-patterns/examples.md` - Netcode for GameObjects の同期・権限・RPC のコード例

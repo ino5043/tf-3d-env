@@ -409,5 +409,6 @@ half4 color = lerp(baseColor, featureColor, mask);
 
 - `agents/unity-architect.md` - プロジェクト構成設計
 - `agents/performance-profiler.md` - パフォーマンス分析
+- `~/.claude/skills/unity-shader-standards/examples.md` - URP シェーダーの構造、SRP Batcher 互換の CBUFFER、バリアント削減、half precision のコード例
 - Unity SRP Batcher ドキュメント
 - Unity Shader Compilation ドキュメント

@@ -482,5 +482,8 @@ public class AssetValidator : AssetPostprocessor
 
 - `agents/unity-architect.md` - プロジェクト構成設計
 - `agents/performance-profiler.md` - パフォーマンス分析
+- `~/.claude/skills/unity-asset-naming/examples.md` - 命名の BAD / GOOD、フォルダ構成テンプレート、命名規約を検査する Editor スクリプト
+- `~/.claude/skills/unity-git-lfs/examples.md` - `.gitattributes` / `.gitignore` テンプレート、LFS コマンド、UnityYAMLMerge の設定
+- `~/.claude/skills/unity-memory-management/examples.md` - Addressables のロードと Release、テクスチャメモリの検査のコード例
 - Unity Addressables ドキュメント
 - Unity Asset Import Pipeline ドキュメント

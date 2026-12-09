@@ -817,5 +817,6 @@ public void TakeDamage_WithPositiveDamage_ReducesHealth()
 - `agents/performance-profiler.md` - パフォーマンステストの閾値
 - `~/.claude/rules/testing.md` - テスト一般ルール
 - `~/.claude/rules/test-evidence.md` - エビデンス収集ルール
+- `~/.claude/skills/unity-architecture-patterns/examples.md` - テストしやすい Pure C# Model と View の分離のコード例
 - Unity Test Framework ドキュメント
 - Unity Performance Testing Extension ドキュメント
